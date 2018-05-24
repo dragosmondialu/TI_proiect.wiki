@@ -1,0 +1,2 @@
+# Scurta descriere a implementarii
+## Adminul poate introduce cărți disponibile în baza de date sau le poate scoate, in timp ce user-ul poate sa își aleaga o carte pe care să o împrumute, sau o poate rezerva. Aceasta aplicatie are rolul de a usura cautarea unei carti in mediul online si de a nu crea disfunctii in cadrul bibliotecilor dintr-un anumit oras.
