@@ -1,9 +1,8 @@
-    # 1. Resurse software:
-    • Eclipse;
-    • Tomcat;
-    • Maven;
-    • Microsoft Word;
-    • MySql;
+  # 1.Resurse software:
+MySQL;
+Eclipse;
+Tomcat;
+Apache;
 
 # 2.Resurse hardware
  Intel(R) Core(TM) I7-5500 cpu @2.4ghz;
