@@ -1,1 +1,1 @@
-Welcome to the TI_proiect wiki!
+Prezentare proiect : Biblioteca online.
